@@ -46,3 +46,6 @@ To contribute to the Health Check Monitoring Service, follow these steps:
 5. Create a pull request: `git pull-request https://github.com/username/health-check-monitoring-service.git`
 ---
 Last updated: v9.5.4
+
+## Changelog
+- v7.3.8: Performance improvements

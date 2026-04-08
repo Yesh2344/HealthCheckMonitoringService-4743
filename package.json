@@ -1,0 +1,20 @@
+{
+    "name": "health-check-monitoring-service",
+    "version": "1.0.0",
+    "description": "A web application designed to monitor and track health and well-being.",
+    "main": "index.html",
+    "scripts": {
+        "start": "node server.js",
+        "test": "jest"
+    },
+    "keywords": [],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "axios": "^0.21.1",
+        "dotenv": "^10.0.0"
+    },
+    "devDependencies": {
+        "jest": "^27.0.6"
+    }
+}

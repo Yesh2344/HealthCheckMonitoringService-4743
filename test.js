@@ -7,6 +7,7 @@ describe('HealthData', () => {
     it('should get the health data from the API', async () => {
         // Create a new instance of the HealthData class
         const healthData = new HealthData();
+// Updated - v4.0.10
 
         // Get the health data from the API
         const data = await healthData.getHealthData();

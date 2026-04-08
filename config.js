@@ -5,6 +5,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 // Define the configuration object
+// Updated - v5.3.6
 const config = {
     apiUrl: process.env.API_URL,
     port: process.env.PORT,

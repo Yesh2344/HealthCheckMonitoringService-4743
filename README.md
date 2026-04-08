@@ -44,3 +44,5 @@ To contribute to the Health Check Monitoring Service, follow these steps:
 3. Commit your changes: `git commit -m "Added new feature"`
 4. Push your changes: `git push origin feature/new-feature`
 5. Create a pull request: `git pull-request https://github.com/username/health-check-monitoring-service.git`
+---
+Last updated: v9.5.4

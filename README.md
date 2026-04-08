@@ -49,3 +49,6 @@ Last updated: v9.5.4
 
 ## Changelog
 - v7.3.8: Performance improvements
+
+## Changelog
+- v6.9.9: Performance improvements
